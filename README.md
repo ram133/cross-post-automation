@@ -5,12 +5,13 @@ Free open-source cross-posting automation for creators. 100% free infrastructure
 
 [![Live](https://img.shields.io/badge/Live_Site-ram133.github.io%2Fcross--post--automation-22d3ee)](https://ram133.github.io/cross-post-automation/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Sponsors](https://img.shields.io/badge/Sponsor-GitHub-ea4aaa)](https://github.com/sponsors/ram133)
 
 Write your content once. CrossPost pushes it to X, LinkedIn, Mastodon, Bluesky and more — without paid SaaS.
 
-**Hub:** [Digital Factory](https://github.com/ram133/digital_factory) · [Growth Playbook](https://github.com/ram133/digital_factory/blob/main/GROWTH_PLAYBOOK.md) · [Start Here](https://github.com/ram133/start-here)
+**Hub:** [Digital Factory](https://github.com/ram133/digital_factory) · [Growth Playbook](https://github.com/ram133/digital_factory/blob/main/GROWTH_PLAYBOOK.md) · [Start Here](https://github.com/ram133/start-here) · [Daily Growth Status](https://github.com/ram133/digital_factory/blob/main/GROWTH_STATUS.md)
 
-> Star this repo if free distribution tools help you. Share it with creators who are tired of paid cross-posting apps.
+> **Star this repo** if free distribution tools help you. **Watch** for updates. Share it with creators who are tired of paid cross-posting apps.
 
 ---
 
@@ -45,12 +46,13 @@ No paid services required. Use free-tier API keys only.
 
 ---
 
-## Free growth tip
+## Free growth & monetization tip
 
 Combine CrossPost with:
 - [Flex AI](https://github.com/ram133/flex-ai) for daily high-signal content
 - [NEWS](https://github.com/ram133/NEWS) for AI signal
 - [Affiliates27bot](https://t.me/Affiliates27bot) to monetize the attention you generate
+- Support the free work via [GitHub Sponsors](https://github.com/sponsors/ram133)
 
 This is the free distribution layer of the Digital Factory system.
 
@@ -73,3 +75,5 @@ MIT — free to use and modify.
 
 Built with Grok (xAI). Free infrastructure only.  
 Part of [Digital Factory](https://github.com/ram133/digital_factory).
+
+**Star · Watch · Share · Ship.**
